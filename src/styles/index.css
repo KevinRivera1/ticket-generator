@@ -1,0 +1,6 @@
+@import '@fontsource-variable/inconsolata';
+@import "tailwindcss";
+
+body {
+  font-family: 'Inconsolata Variable', monospace;
+}
